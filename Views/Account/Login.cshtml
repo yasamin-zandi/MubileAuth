@@ -1,0 +1,19 @@
+﻿<h2>Login</h2>
+
+<div class="form-container">
+    <h2>ورود</h2>
+    <form method="post">
+        <input name="username" placeholder="نام کاربری" /><br />
+        <input name="password" type="password" placeholder="رمز عبور" /><br />
+        <button type="submit">ورود</button>
+        <a asp-controller="Account" asp-action="Register" class="btn">
+            ثبت نام
+        </a>
+    </form>
+
+</div>
+
+@if (ViewBag.Error != null)
+{
+    <p style="color:red">@ViewBag.Error</p>
+}
